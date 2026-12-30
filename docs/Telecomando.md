@@ -6,4 +6,4 @@ Per i tasti pellicola e YouTube abilita TV Home · Pulsante pellicola in Accessi
 
 Per annullare la rimappatura rimuovi l'azione da tvQuickActions e disattiva il servizio TV Home in Accessibilità.
 
-Per il controllo facoltativo del tasto Home consulta [HomeGuard](optional/home-guard/README.md).
+Per il controllo facoltativo del tasto Home consulta [HomeGuard](../optional/home-guard/README.md).

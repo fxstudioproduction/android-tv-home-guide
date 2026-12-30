@@ -12,4 +12,4 @@ javac --release 8 -cp "$jar" -d "$tmp/classes" ./*.java
 "$bt/aapt" package -f -M AndroidManifest.xml -I "$jar" -F "$tmp/app.apk"
 zip -q -j "$tmp/app.apk" "$tmp/dex/classes.dex"
 "$bt/zipalign" -f 4 "$tmp/app.apk" "$tmp/aligned.apk"
-"$bt/apksigner" sign --ks "${TVHOME_KEYSTORE:-../../tvhome-signing.jks}" --ks-key-alias local --out ../HomeGuard.apk "$tmp/aligned.apk"
+"$bt/apksigner" sign --ks "${TVHOME_KEYSTORE:-../../../source/tvhome-signing.jks}" --ks-key-alias local --out ../HomeGuard.apk "$tmp/aligned.apk"

@@ -3,3 +3,4 @@
 tools/platform-tools/
 source/assets/*
 .DS_Store
+*.idsig

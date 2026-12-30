@@ -24,3 +24,5 @@ Usa `adb devices -l`, poi `adb -s DESTINAZIONE shell getprop ro.product.model` e
 ## Recupero
 
 Conserva la chiave di firma locale per gli aggiornamenti dell'APK. Una firma diversa impedisce l'aggiornamento sopra l'app esistente. Prima di rimappare Home verifica che sia possibile tornare alle impostazioni Android con il telecomando. Prova separatamente ogni tasto fisico. I codici 4057 e 4065 e le scansioni 240 e 245 dipendono dal modello.
+
+HomeGuard è un componente facoltativo in optional/home-guard. Richiede un permesso speciale per ripristinare l’interruttore di accessibilità. Leggi il relativo README prima di abilitarlo.

@@ -19,7 +19,7 @@ Usa `adb devices -l`, poi `adb -s DESTINAZIONE shell getprop ro.product.model` e
 - [TV Bro](https://github.com/truefedex/tv-bro/releases) per il browser Gecko. Verifica il nome del pacchetto installato.
 - SmartTube Stable, pacchetto org.smarttube.stable, per il tasto YouTube. Se assente, il tasto mantiene il comportamento originale.
 - tvQuickActions Free dal Play Store per associare il tasto Home. La mappatura richiede l'abilitazione del servizio di accessibilità sulla TV.
-- RetroArch a 32 bit e core mGBA per la scorciatoia Pokémon. L'utente deve procurare legalmente il proprio file `/storage/emulated/0/RetroArch/Giochi/Pokemon-Smeraldo.gba`. Il core deve essere installato nella directory cores di RetroArch. Salvataggi e ROM restano sulla TV.
+- RetroArch a 32 bit e core mGBA per la scorciatoia Pokémon. L'utente deve procurare legalmente il proprio file `/storage/emulated/0/RetroArch/Giochi/Pokemon-Smeraldo.gba`. Il core deve essere installato nella directory cores di RetroArch. Salvataggi e ROM restano sulla TV. Segui [RetroArch](RetroArch.md) per configurare core, directory e controller, e [Telecomando](Telecomando.md) per la rimappatura.
 
 ## Recupero
 

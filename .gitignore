@@ -4,3 +4,8 @@ tools/platform-tools/
 source/assets/*
 .DS_Store
 *.idsig
+
+*.gba
+*.srm
+*.sav
+*.state*

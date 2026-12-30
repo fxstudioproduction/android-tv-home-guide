@@ -1,0 +1,5 @@
+*.jks
+*.apk
+tools/platform-tools/
+source/assets/*
+.DS_Store

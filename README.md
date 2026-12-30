@@ -1,6 +1,6 @@
-# TCL TV Home Guide
+# Android TV Home Guide
 
-Launcher Android TV per organizzare le app, usare il telecomando e aprire TV Bro. Progetto di esempio per TCL G19 e G10. La schermata usa uno sfondo a colori e permette di ordinare i preferiti con una pressione lunga su OK.
+Launcher Android TV per organizzare le app, usare il telecomando e aprire TV Bro. Pensato per Android TV, con configurazioni del telecomando verificate sulla TCL G19 e G10. La schermata usa uno sfondo a colori e permette di ordinare i preferiti con una pressione lunga su OK.
 
 ## Installazione
 
